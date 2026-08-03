@@ -3,7 +3,7 @@ import axios from 'axios';
 import { exec } from 'child_process';
 
 const client = new OpenAI({
-    apiKey: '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',
+    apiKey: '',
 });
 
 async function getWeatherData(cityName) {
