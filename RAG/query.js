@@ -3,7 +3,7 @@ import { QdrantVectorStore } from '@langchain/qdrant';
 import OpenAI from 'openai'
 
 const client = new OpenAI({
-     apiKey: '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',
+     apiKey: '',
 
 });
 async function query(userQuery){
@@ -11,7 +11,7 @@ async function query(userQuery){
     //Convert user query to vector embeddings?
       const embeddings = new OpenAIEmbeddings({
         model: 'text-embedding-3-small',
-        apiKey: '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',
+        apiKey: '',
     });
 
     //search the vector in the qdrant
