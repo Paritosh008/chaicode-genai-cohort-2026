@@ -1,7 +1,7 @@
 import { OpenAI } from 'openai';
 
 const client = new OpenAI({
-    apiKey: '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',
+    apiKey: '',
 });
 
 async function main() {
