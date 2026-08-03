@@ -12,7 +12,7 @@ async function generateVectorEmbeddingsForFile(filepath) {
     //Initalize the embedding model
     const embeddings = new OpenAIEmbeddings({
         model: 'text-embedding-3-small',
-        apiKey: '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',
+        apiKey: '',
     });
 
     const vectorStore = await QdrantVectorStore.fromExistingCollection(
