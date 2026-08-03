@@ -1,0 +1,4 @@
+body { font-family: 'Comic Sans MS', cursive, sans-serif; background-color: #f0f8ff; }  
+h1 { color: #663399; text-align: center; }  
+button { background-color: #ff6347; border: none; color: white; padding: 10px 20px; text-decoration: none; margin: 4px 2px; cursor: pointer; }  
+ul { list-style-type: none; } 
