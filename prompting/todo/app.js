@@ -1,1 +1,2 @@
 function addTask() { let taskInput = document.getElementById('taskInput'); if (taskInput.value) { let li = document.createElement('li'); li.textContent = taskInput.value + ' ??'; document.getElementById('taskList').appendChild(li); taskInput.value = ''; console.log('Added a task, because why not add more chaos?'); } else { alert('Oopsy! Task cannot be empty. ??'); } } 
+console.logg("addTask",addtask)
